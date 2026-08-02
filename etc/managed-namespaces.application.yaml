@@ -1,3 +1,5 @@
+# yamllint disable rule:line-length
+---
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
@@ -9,7 +11,7 @@ spec:
     server: 'https://kubernetes.default.svc'
   source:
     path: managed-namespaces/overlays
-    repoURL: 'https://github.com/REPLACE_THIS/rht-summit-2023-gitops-cluster-mgmt'
+    repoURL: 'https://github.com/loacker-dev/rht-summit-2023-gitops-cluster-mgmt'
     targetRevision: HEAD
   project: default
   syncPolicy:
